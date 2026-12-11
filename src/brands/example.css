@@ -1,0 +1,19 @@
+:root[data-brand='example'] {
+  --ds-bg: #f0fdfa;
+  --ds-primary: #0f766e;
+  --ds-primary-hover: #115e59;
+  --ds-primary-soft: #ccfbf1;
+  --ds-violet: #0e7490;
+  --ds-violet-soft: #ecfeff;
+  --ds-sidebar: #f0fdfa;
+}
+
+.dark[data-brand='example'] {
+  --ds-bg: #042f2e;
+  --ds-primary: #2dd4bf;
+  --ds-primary-hover: #5eead4;
+  --ds-primary-soft: #134e4a;
+  --ds-violet: #67e8f9;
+  --ds-violet-soft: #164e63;
+  --ds-sidebar: #042f2e;
+}

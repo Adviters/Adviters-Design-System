@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+@import './assets/fonts/fonts.css';
+@import './tokens/siga.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@source './components';
+@source './theme';
+
+@theme inline {
+  --color-bg: var(--ds-bg);
+  --color-surface: var(--ds-surface);
+  --color-surface-raised: var(--ds-surface-raised);
+  --color-border: var(--ds-border);
+  --color-border-subtle: var(--ds-border-subtle);
+  --color-text: var(--ds-text);
+  --color-muted: var(--ds-muted);
+  --color-placeholder: var(--ds-placeholder);
+  --color-primary: var(--ds-primary);
+  --color-primary-hover: var(--ds-primary-hover);
+  --color-primary-soft: var(--ds-primary-soft);
+  --color-violet: var(--ds-violet);
+  --color-violet-soft: var(--ds-violet-soft);
+  --color-danger: var(--ds-danger);
+  --color-danger-bg: var(--ds-danger-bg);
+  --color-success: var(--ds-success);
+  --color-success-bg: var(--ds-success-bg);
+  --color-warning: var(--ds-warning);
+  --color-warning-bg: var(--ds-warning-bg);
+  --color-sidebar: var(--ds-sidebar);
+  --font-sans: var(--ds-font-sans);
+  --font-display: var(--ds-font-display);
+}
+
+body {
+  margin: 0;
+  background: var(--ds-bg);
+  color: var(--ds-text);
+  font-family: var(--ds-font-sans);
+  line-height: 1.5;
+}

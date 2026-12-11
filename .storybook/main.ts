@@ -7,6 +7,9 @@ const config: StorybookConfig = {
     options: {},
   },
   async viteFinal(config) {
+    if (process.env.GITHUB_PAGES === 'true') {
+      config.base = '/Adviters-Design-System/'
+    }
     const { default: tailwindcss } = await import('@tailwindcss/vite')
     config.plugins = [...(config.plugins ?? []), tailwindcss()]
     return config
